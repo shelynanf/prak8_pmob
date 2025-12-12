@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "80653812090",
+    "firebase_url": "https://post8pmob286-default-rtdb.asia-southeast1.firebasedatabase.app/",
+    "project_id": "post8pmob286",
+    "storage_bucket": "post8pmob286.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:80653812090:android:f890c3c5501852c72c96c3",
+        "android_client_info": {
+          "package_name": "com.shely.post8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCi00lxZ_a5jgptSS8Sg5yng7zfs7D6MBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
